@@ -1,0 +1,159 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  touch-action: manipulation;
+}
+
+body {
+  background: #21152d;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  padding: 12px;
+}
+
+header {
+  padding: 12px;
+}
+
+h1 {
+  color: #ffacd0;
+  font-size: 30px;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  color: #d9b9d9;
+  margin-top: 6px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+  max-width: 900px;
+  margin: 12px auto;
+}
+
+.stat {
+  background: #382747;
+  border: 1px solid #76517c;
+  border-radius: 10px;
+  padding: 10px 3px;
+  font-size: 13px;
+}
+
+.stat strong {
+  display: block;
+  color: #ffb5d5;
+  font-size: 19px;
+  margin-top: 5px;
+}
+
+#gameCanvas {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin: auto;
+  border: 3px solid #ed9fc5;
+  border-radius: 12px;
+  background: #f9dced;
+}
+
+.fever-bar {
+  max-width: 900px;
+  margin: 12px auto;
+  background: #49334e;
+  border-radius: 20px;
+  height: 15px;
+  overflow: hidden;
+}
+
+#feverFill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #ff8c42, #ffe04c);
+  transition: width .2s;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 15px auto;
+}
+
+.control {
+  border: 0;
+  border-radius: 14px;
+  padding: 16px 22px;
+  font-weight: bold;
+  font-size: 15px;
+  color: white;
+  min-width: 145px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#creamButton {
+  background: #e65b9d;
+}
+
+#toppingButton {
+  background: #9b6bda;
+}
+
+#creamButton:active,
+#toppingButton:active {
+  transform: scale(.96);
+  filter: brightness(.85);
+}
+
+#message {
+  color: #ffd3e6;
+  min-height: 25px;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.instructions {
+  max-width: 650px;
+  margin: 15px auto;
+  padding: 14px;
+  background: #382747;
+  border-radius: 12px;
+  color: #e7d8ed;
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+#restartButton {
+  background: #59446b;
+  border: 1px solid #a78bb7;
+  border-radius: 10px;
+  color: white;
+  padding: 12px 25px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+@media(max-width: 480px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  .control {
+    min-width: 135px;
+    padding: 16px 12px;
+  }
+
+  .stat {
+    font-size: 11px;
+  }
+}

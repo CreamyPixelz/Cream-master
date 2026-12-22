@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cream Master</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <h1>🍰 Cream Master</h1>
+
+    <!-- Game Statistics -->
+    <div class="stats">
+        <p>Score: <span id="score">0</span></p>
+        <p>Coins: <span id="coins">0</span></p>
+        <p>Level: <span id="level">1</span></p>
+        <p>Lives: <span id="lives">3</span></p>
+        <p>Combo: <span id="combo">0</span></p>
+    </div>
+
+    <!-- Fever Meter -->
+    <div class="fever">
+        <p>🔥 FEVER MODE</p>
+        <div class="fever-bar">
+            <div id="feverFill"></div>
+        </div>
+    </div>
+
+    <!-- Game Area -->
+    <div id="game-container">
+        <canvas id="gameCanvas" width="360" height="500"></canvas>
+    </div>
+
+    <!-- Game Controls -->
+    <div class="controls">
+        <button id="creamButton">🍦 Hold for Cream</button>
+        <button id="toppingButton">🍒 Add Topping</button>
+    </div>
+
+    <!-- Game Message -->
+    <p id="message">Get ready to decorate!</p>
+
+    <!-- Restart Button -->
+    <button onclick="restartGame()">🔄 Restart Game</button>
+
+    <!-- Connect JavaScript -->
+    <script src="Game.js"></script>
+
+</body>
+</html>
